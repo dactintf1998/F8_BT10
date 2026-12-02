@@ -290,12 +290,11 @@ p {
     gap: 1.5rem;
 }
 /* Contact page */
-
 .page {
     margin: 110px 0px;
 }
 
-.page__container {
+.page__container__contact {
     display: flex;
     flex-direction: column;
     gap: 110px;
@@ -303,7 +302,7 @@ p {
 
 .page__picture {
     display: flex;
-    justify-content: space-between;
+    justify-content: space-around;
 }
 .page__pictureL {
     background: url(https://themazine.com/html/scholars-lms/images/inner-page/3.jpg);
