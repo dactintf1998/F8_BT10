@@ -951,8 +951,7 @@ p {
     content: " ";
     background-color: #aaa;
     border-radius: 10px;
-    transition:
-        background-color linear 0.2s;
+    transition: background-color linear 0.2s;
 }
 
 .c-checkbox__switch::before {
@@ -971,6 +970,9 @@ p {
         background-color linear 0.2s;
 }
 
+#c-checkbox {
+    display: none;
+}
 #c-checkbox:checked ~ .c-type .c-checkbox__checkbox {
     width: 50px;
     height: 50px;
